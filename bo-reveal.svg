@@ -29,9 +29,11 @@
     <ellipse cx="101" cy="43" rx="23" ry="10" fill="#fff" opacity="0.55"/>
     <rect x="83" y="55" width="74" height="51" rx="25.5" fill="url(#v)"/>
     <ellipse cx="106" cy="63" rx="19" ry="6" fill="#fff" opacity="0.13"/>
-    <path d="M95 83 Q103 71 111 83" stroke="#22d3ee" stroke-width="6" fill="none" stroke-linecap="round"/>
-    <path d="M129 83 Q137 71 145 83" stroke="#22d3ee" stroke-width="6" fill="none" stroke-linecap="round"/>
-    <path d="M113 95 Q120 101 127 95" stroke="#22d3ee" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M93 86 C93 60 113 60 113 86 Q103 81.5 93 86 Z" fill="url(#e)"/>
+    <path d="M127 86 C127 60 147 60 147 86 Q137 81.5 127 86 Z" fill="url(#e)"/>
+    <circle cx="100" cy="72.5" r="3" fill="#ffffff" opacity="0.95"/>
+    <circle cx="134" cy="72.5" r="3" fill="#ffffff" opacity="0.95"/>
+    <path d="M110 94.5 Q120 103.5 130 94.5" stroke="#22d3ee" stroke-width="3" fill="none" stroke-linecap="round"/>
     <g transform="translate(96 38) rotate(-15) scale(0.69)"><path d="M-2 3 C-6 9 -8 14 -7 19 C-4 17 -1 10 1 4Z" fill="#0284c7"/><path d="M2 3 C6 9 8 14 7 19 C4 17 1 10 -1 4Z" fill="#0284c7"/><path d="M-3 0 C-15 -11 -24 -1 -12 8 C-7 11 -3 6 -3 0Z" fill="#0ea5e9"/><path d="M3 0 C15 -11 24 -1 12 8 C7 11 3 6 3 0Z" fill="#0ea5e9"/><rect x="-4" y="-2.5" width="8" height="9" rx="2.5" fill="#0284c7"/></g>
   </g></g>
 </svg>
