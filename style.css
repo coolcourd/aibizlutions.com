@@ -2714,3 +2714,6 @@ h2.section-title { font-size: 32px; line-height: 1.2; margin-bottom: 12px; }
 .hero-section .hero-free { margin: 12px auto 0; font-size: 16px; }
 .hero-section .hero-cta-group + .hero-free { margin-top: 20px; }
 .bobotty-section .hero-inline-link { color: #7dd3fc; text-decoration: underline; }
+
+/* Project form is the Bo Botty form (2026-12-02) */
+.project-form-embed { display: block; margin: 0 auto; background: #fff; border-radius: 16px; }
