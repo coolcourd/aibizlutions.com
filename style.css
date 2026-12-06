@@ -2724,3 +2724,21 @@ h2.section-title { font-size: 32px; line-height: 1.2; margin-bottom: 12px; }
 /* links in a section intro stay on one line, and the intro splits evenly (owner 2026-12-06) */
 .section-subtitle { text-wrap: balance; }
 .section-subtitle a { white-space: nowrap; }
+
+/* Common questions (owner 2026-12-06): one column of open/close rows, a 44px+ target per question */
+.faq-section { background: #F8FAFC; }
+.faq-list { max-width: 760px; margin: 32px auto 0; border-top: 1px solid #E2E8F0; }
+.faq-item { border-bottom: 1px solid #E2E8F0; }
+.faq-item summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 44px; padding: 16px 4px; font-size: 18px; font-weight: 600; color: var(--bo-ink, #0F172A); }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: ""; flex: none; width: 10px; height: 10px; border: solid #0369A1; border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform 200ms; margin-right: 6px; }
+.faq-item[open] summary::after { transform: rotate(-135deg); }
+.faq-item summary:focus-visible { outline: 2px solid #0369A1; outline-offset: 2px; border-radius: 8px; }
+.faq-item p { margin: 0 4px 20px; font-size: 16px; line-height: 1.7; color: #334155; max-width: 68ch; }
+.faq-item p a { color: #0369A1; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { .faq-item summary::after { transition: none; } }
+.faq-more { text-align: center; margin: 24px 0 0; font-size: 16px; }
+.faq-more a { color: #0369A1; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.faq-page .faq-group { margin-top: 40px; }
+.faq-page .faq-group h2 { font-size: 24px; margin: 0 0 8px; }
+.faq-page .faq-list { margin-top: 0; }
