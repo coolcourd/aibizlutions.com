@@ -2720,3 +2720,7 @@ h2.section-title { font-size: 32px; line-height: 1.2; margin-bottom: 12px; }
 
 /* Project form is the Bo Botty form (2026-12-02) */
 .project-form-embed { display: block; margin: 0 auto; background: #fff; border-radius: 16px; }
+
+/* links in a section intro stay on one line, and the intro splits evenly (owner 2026-12-06) */
+.section-subtitle { text-wrap: balance; }
+.section-subtitle a { white-space: nowrap; }
