@@ -2744,3 +2744,8 @@ h2.section-title { font-size: 32px; line-height: 1.2; margin-bottom: 12px; }
 .faq-page .faq-list { margin-top: 0; }
 .bobotty-section .tz-more{text-align:center;margin:14px 0 0;font-size:15px}
 .bobotty-section .tz-more a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:3px}
+/* In-text links between related pages (2026-12-08) */
+a.tl, .faq-item p a.tl { color: #0369A1; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; white-space: normal; }
+a.tl:hover { color: #075985; }
+.bobotty-section a.tl, .hero-section a.tl { color: #7dd3fc; }
+.bobotty-section a.tl:hover, .hero-section a.tl:hover { color: #bae6fd; }
